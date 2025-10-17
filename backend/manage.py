@@ -1,0 +1,1 @@
+# Wrapper para comandos Django (se creará con django-admin startproject)\n

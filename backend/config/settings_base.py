@@ -1,0 +1,1 @@
+# Ajustes base; luego settings_dev.py / settings_prod.py\n

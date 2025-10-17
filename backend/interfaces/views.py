@@ -1,0 +1,1 @@
+# Adaptadores primarios (controladores, DRF views)\n

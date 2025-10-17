@@ -1,0 +1,1 @@
+# Adaptadores secundarios (ORM/Django, gateways)\n
